@@ -45,7 +45,7 @@ Third parties and products can be selected from a searchable dropdown (backed by
 `sqlfilters` search), or by entering their numeric ID directly.
 
 > **Note on follow-ups:** the **Follow-Up (CRM)** resource requires the
-> [`relationadherent`](https://github.com/schoenlns) module on the Dolibarr side (routes under
+> [`relationadherent`](https://github.com/maxschoendorff) module on the Dolibarr side (routes under
 > `/relationadherent`). A follow-up records an interaction with a member: type, date, subject,
 > description, status, reminder date, **priority** (1 to 3, shown as that many stars in
 > Dolibarr, 1 by default), **assigned Dolibarr user** and **outcome**
