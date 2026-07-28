@@ -3,7 +3,7 @@
 	"version": "0.5.0",
 	"description": "n8n community node to interact with the Dolibarr ERP/CRM REST API",
 	"license": "MIT",
-	"homepage": "https://github.com/schoenlns/n8n-nodes-dolibarr",
+	"homepage": "https://github.com/maxschoendorff/n8n-nodes-dolibarr",
 	"keywords": [
 		"n8n-community-node-package",
 		"dolibarr",
@@ -12,11 +12,11 @@
 	],
 	"author": {
 		"name": "laurent",
-		"email": "schoendo@gmail.com"
+		"email": "administration@schoendorff.fr"
 	},
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/schoenlns/n8n-nodes-dolibarr.git"
+		"url": "https://github.com/maxschoendorff/n8n-nodes-dolibarr.git"
 	},
 	"scripts": {
 		"build": "n8n-node build",
